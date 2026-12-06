@@ -1,0 +1,4 @@
+Independent FAT12 root directory inspection (not an Autopsy screenshot)
+('README.TXT', 56, 2, False)
+('NOTES.TXT', 63, 3, False)
+('_TAGING.TXT', 240, 4, True)

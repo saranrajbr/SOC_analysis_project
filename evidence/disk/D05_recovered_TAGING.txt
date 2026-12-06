@@ -1,0 +1,6 @@
+=== STAGING LIST (attacker) ===
+Compromised account: backup_svc
+Exfil target: 45.77.201.9 (C2)
+Files staged: customers.csv, payroll_2026.xlsx, vpn_keys.zip
+Persistence: root crontab calling gate.php
+FLAG{[REDACTED]}
